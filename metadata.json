@@ -1,0 +1,6 @@
+{
+  "name": "Công cụ Luyện tập Giao tiếp Học đường",
+  "description": "Ứng dụng đóng vai mô phỏng cuộc hội thoại với phụ huynh, học sinh và đánh giá kỹ năng giao tiếp dành cho giáo viên.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
